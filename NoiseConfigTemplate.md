@@ -1,0 +1,7 @@
+# NoiseConfigTemplate
+
+## .
+* Type: [NoiseSeeded](./NoiseSeeded)    
+
+
+
