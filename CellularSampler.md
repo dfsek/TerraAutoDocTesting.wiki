@@ -1,4 +1,4 @@
-# CellularNoiseTemplate
+# CellularSampler
 Inherits from [NoiseTemplate](./NoiseTemplate)
 
 ## distance

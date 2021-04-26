@@ -1,4 +1,4 @@
-# SamplerTemplate
+# NoiseSeeded
 
 ## dimensions
 * Default value: dimensions = 2    

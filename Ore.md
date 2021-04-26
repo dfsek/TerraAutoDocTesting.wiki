@@ -1,4 +1,4 @@
-# OreTemplate
+# Ore
 
 ## id
 * Type: [String](./String)    

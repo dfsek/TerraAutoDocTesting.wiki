@@ -1,4 +1,4 @@
-# ConstantNoiseTemplate
+# ConstantSampler
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## value

@@ -1,4 +1,4 @@
-# NoiseTemplate
+# NoiseFunction
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## frequency

@@ -1,4 +1,4 @@
-# BiomeTemplate
+# TerraBiome
 
 ## id
 * Type: [String](./String)    

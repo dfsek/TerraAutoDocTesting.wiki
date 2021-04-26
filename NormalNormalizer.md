@@ -1,4 +1,4 @@
-# NormalNormalizerTemplate
+# NormalNormalizer
 Inherits from [NormalizerTemplate](./NormalizerTemplate)
 
 ## mean

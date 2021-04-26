@@ -1,4 +1,4 @@
-# ImageSamplerTemplate
+# ImageSampler
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## image

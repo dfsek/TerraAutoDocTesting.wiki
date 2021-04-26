@@ -1,4 +1,4 @@
-# StructureTemplate
+# TerraStructure
 
 ## id
 * Type: [String](./String)    

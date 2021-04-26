@@ -1,4 +1,4 @@
-# GaborNoiseTemplate
+# GaborNoiseSampler
 Defines a Gabor noise function.
     
 Inherits from [NoiseTemplate](./NoiseTemplate)

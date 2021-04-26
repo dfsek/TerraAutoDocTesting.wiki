@@ -1,4 +1,4 @@
-# PaletteTemplate
+# Palette
 
 ## noise
 * Default value: noise    

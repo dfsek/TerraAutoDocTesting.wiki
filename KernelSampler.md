@@ -1,4 +1,4 @@
-# KernelTemplate
+# KernelSampler
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## kernel

@@ -1,4 +1,4 @@
-# DomainWarpTemplate
+# DomainWarpedSampler
 Defines a domain-warped noise function.
     
 Inherits from [SamplerTemplate](./SamplerTemplate)

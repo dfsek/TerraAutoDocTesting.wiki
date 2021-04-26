@@ -1,4 +1,4 @@
-# PingPongTemplate
+# PingPongSampler
 Inherits from [FractalTemplate](./FractalTemplate)
 
 ## ping-pong

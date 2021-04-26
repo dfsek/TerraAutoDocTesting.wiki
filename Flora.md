@@ -1,4 +1,4 @@
-# FloraTemplate
+# Flora
 
 ## id
 * Type: [String](./String)    

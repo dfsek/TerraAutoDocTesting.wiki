@@ -1,4 +1,4 @@
-# FractalTemplate
+# FractalNoiseFunction
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## octaves

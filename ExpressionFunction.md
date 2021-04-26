@@ -1,4 +1,4 @@
-# ExpressionFunctionTemplate
+# ExpressionFunction
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## variables

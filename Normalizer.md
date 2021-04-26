@@ -1,4 +1,4 @@
-# NormalizerTemplate
+# Normalizer
 Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## function

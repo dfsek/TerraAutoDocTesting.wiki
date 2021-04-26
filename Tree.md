@@ -1,4 +1,4 @@
-# TreeTemplate
+# Tree
 
 ## scripts
 * Type: [ProbabilityCollection](./ProbabilityCollection)\<[StructureScript](./StructureScript)\>    

@@ -1,4 +1,4 @@
-# LinearNormalizerTemplate
+# ClampNormalizer
 Inherits from [NormalizerTemplate](./NormalizerTemplate)
 
 ## max
