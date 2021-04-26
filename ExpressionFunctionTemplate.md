@@ -14,13 +14,13 @@ Inherits from [SamplerTemplate](./SamplerTemplate)
 
 ## functions
 * Default value: functions = new LinkedHashMap<>()    
-* Type: [LinkedHashMap](./LinkedHashMap)\<[String](./String), [NoiseSeeded](./NoiseSeeded)\>    
+* Type: [Map](./Map)\<[String](./String), [NoiseSeeded](./NoiseSeeded)\>    
 
 
 
 ## expressions
 * Default value: expressions = new LinkedHashMap<>()    
-* Type: [LinkedHashMap](./LinkedHashMap)\<[String](./String), [FunctionTemplate](./FunctionTemplate)\>    
+* Type: [Map](./Map)\<[String](./String), [FunctionTemplate](./FunctionTemplate)\>    
 
 
 

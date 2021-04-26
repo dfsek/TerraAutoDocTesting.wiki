@@ -19,7 +19,7 @@
 
 ## functions
 * Default value: functions = new LinkedHashMap<>()    
-* Type: [LinkedHashMap](./LinkedHashMap)\<[String](./String), [FunctionTemplate](./FunctionTemplate)\>    
+* Type: [Map](./Map)\<[String](./String), [FunctionTemplate](./FunctionTemplate)\>    
 
 
 
