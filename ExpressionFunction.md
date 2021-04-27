@@ -1,5 +1,6 @@
 # ExpressionFunction
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
 
 ## variables
 * Default value: vars = new HashMap<>()    

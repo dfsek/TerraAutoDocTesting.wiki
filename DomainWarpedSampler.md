@@ -1,7 +1,8 @@
 # DomainWarpedSampler
 Defines a domain-warped noise function.
     
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
 
 ## warp
 * Type: [NoiseSeeded](./NoiseSeeded)    

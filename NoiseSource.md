@@ -1,7 +1,8 @@
-# NoiseSourceTemplate
+# NoiseSource
 Configures a noise-based biome source.
     
-Inherits from [SourceTemplate](./SourceTemplate)
+Inherits from [SourceSeeded](./SourceSeeded)    
+    
 
 ## noise
 * Type: [NoiseSeeded](./NoiseSeeded)    

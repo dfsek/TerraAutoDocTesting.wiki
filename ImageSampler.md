@@ -1,5 +1,6 @@
 # ImageSampler
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
 
 ## image
 * Type: [BufferedImage](./BufferedImage)    
@@ -12,7 +13,7 @@ Inherits from [SamplerTemplate](./SamplerTemplate)
 
 
 ## channel
-* Type: [ImageSampler.Channel](./ImageSampler.Channel)    
+* Type: [ImageSampler](./ImageSampler)\<[Channel](./Channel)\>    
 
 
 

@@ -1,5 +1,12 @@
 # FractalNoiseFunction
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
+Children:
+* [PingPongSampler](./PingPongSampler)
+* [RidgedFractalSampler](./RidgedFractalSampler)
+* [BrownianMotionSampler](./BrownianMotionSampler)
+    
+
 
 ## octaves
 * Default value: octaves = 3    

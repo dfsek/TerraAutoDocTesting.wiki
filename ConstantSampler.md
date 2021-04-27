@@ -1,5 +1,6 @@
 # ConstantSampler
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
 
 ## value
 * Default value: value = 0d    

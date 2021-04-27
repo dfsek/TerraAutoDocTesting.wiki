@@ -1,14 +1,11 @@
-# BorderListMutatorTemplate
-Inherits from [MutatorStageTemplate](./MutatorStageTemplate)
+# ReplaceListMutator
+Inherits from [MutatorStage](./MutatorStage)    
+    
 
-## from
+## default-from
 * Type: [String](./String)    
 
-
-
-## default-replace
-* Type: [String](./String)    
-
+Default tag to replace from
 
 
 ## default-to
@@ -16,7 +13,7 @@ Inherits from [MutatorStageTemplate](./MutatorStageTemplate)
 
 
 
-## replace
+## to
 * Type: [Map](./Map)\<[BiomeBuilder](./BiomeBuilder), [ProbabilityCollection](./ProbabilityCollection)\<[BiomeBuilder](./BiomeBuilder)\>\>    
 
 

@@ -1,5 +1,6 @@
 # NormalNormalizer
-Inherits from [NormalizerTemplate](./NormalizerTemplate)
+Inherits from [Normalizer](./Normalizer)    
+    
 
 ## mean
 * Type: [Double](./Double)    

@@ -53,7 +53,7 @@
 
 ## search
 * Default value: search = TerraFlora.Search.UP    
-* Type: [TerraFlora.Search](./TerraFlora.Search)    
+* Type: [TerraFlora](./TerraFlora)\<[Search](./Search)\>    
 
 
 

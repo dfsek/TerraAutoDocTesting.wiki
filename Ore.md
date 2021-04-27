@@ -12,7 +12,7 @@
 
 ## type
 * Default value: oreType = Ore.Type.VANILLA    
-* Type: [Ore.Type](./Ore.Type)    
+* Type: [Ore](./Ore)\<[Type](./Type)\>    
 
 
 

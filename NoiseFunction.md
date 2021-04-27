@@ -1,5 +1,12 @@
 # NoiseFunction
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
+Children:
+* [NoiseFunction](./NoiseFunction)
+* [CellularSampler](./CellularSampler)
+* [GaborNoiseSampler](./GaborNoiseSampler)
+    
+
 
 ## frequency
 * Default value: frequency = 0.02d    

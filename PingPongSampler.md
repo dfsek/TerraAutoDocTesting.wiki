@@ -1,5 +1,6 @@
 # PingPongSampler
-Inherits from [FractalTemplate](./FractalTemplate)
+Inherits from [FractalNoiseFunction](./FractalNoiseFunction)    
+    
 
 ## ping-pong
 * Default value: pingPong = 2.0D    

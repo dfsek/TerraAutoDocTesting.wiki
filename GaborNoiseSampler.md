@@ -1,7 +1,8 @@
 # GaborNoiseSampler
 Defines a Gabor noise function.
     
-Inherits from [NoiseTemplate](./NoiseTemplate)
+Inherits from [NoiseFunction](./NoiseFunction)    
+    
 
 ## rotation
 * Default value: rotation = 0.25    

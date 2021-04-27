@@ -1,7 +1,7 @@
 # ConfigPackPostTemplate
 
 ## biomes
-* Type: [BiomeProvider.BiomeProviderBuilder](./BiomeProvider.BiomeProviderBuilder)    
+* Type: [BiomeProvider](./BiomeProvider)\<[BiomeProviderBuilder](./BiomeProviderBuilder)\>    
 
 
 

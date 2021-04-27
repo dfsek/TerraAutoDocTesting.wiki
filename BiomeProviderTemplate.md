@@ -1,6 +1,12 @@
 # BiomeProviderTemplate
 Configures a biome provider.
     
+Children:
+* [ImageProviderTemplate](./ImageProviderTemplate)
+* [SingleBiomeProviderTemplate](./SingleBiomeProviderTemplate)
+* [BiomePipelineTemplate](./BiomePipelineTemplate)
+    
+
 
 ## resolution
 * Default value: resolution = 1    

@@ -1,7 +1,8 @@
 # BiomePipelineTemplate
 Configures a biome pipeline.
     
-Inherits from [BiomeProviderTemplate](./BiomeProviderTemplate)
+Inherits from [BiomeProviderTemplate](./BiomeProviderTemplate)    
+    
 
 ## pipeline.initial-size
 * Default value: initialSize = 2    

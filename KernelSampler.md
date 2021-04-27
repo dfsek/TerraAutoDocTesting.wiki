@@ -1,5 +1,6 @@
 # KernelSampler
-Inherits from [SamplerTemplate](./SamplerTemplate)
+Inherits from [NoiseSeeded](./NoiseSeeded)    
+    
 
 ## kernel
 * Type: [List](./List)\<[List](./List)\<[Double](./Double)\>\>    

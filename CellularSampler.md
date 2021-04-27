@@ -1,15 +1,16 @@
 # CellularSampler
-Inherits from [NoiseTemplate](./NoiseTemplate)
+Inherits from [NoiseFunction](./NoiseFunction)    
+    
 
 ## distance
 * Default value: cellularDistanceFunction = CellularSampler.DistanceFunction.EuclideanSq    
-* Type: [CellularSampler.DistanceFunction](./CellularSampler.DistanceFunction)    
+* Type: [CellularSampler](./CellularSampler)\<[DistanceFunction](./DistanceFunction)\>    
 
 
 
 ## return
 * Default value: cellularReturnType = CellularSampler.ReturnType.Distance    
-* Type: [CellularSampler.ReturnType](./CellularSampler.ReturnType)    
+* Type: [CellularSampler](./CellularSampler)\<[ReturnType](./ReturnType)\>    
 
 
 

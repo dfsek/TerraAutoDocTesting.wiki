@@ -1,5 +1,6 @@
 # ClampNormalizer
-Inherits from [NormalizerTemplate](./NormalizerTemplate)
+Inherits from [Normalizer](./Normalizer)    
+    
 
 ## max
 * Type: [Double](./Double)    
