@@ -2,7 +2,6 @@
 Inherits from [NoiseSeeded](./NoiseSeeded)    
     
 Children:
-* [NoiseFunction](./NoiseFunction)
 * [CellularSampler](./CellularSampler)
 * [GaborNoiseSampler](./GaborNoiseSampler)
     
